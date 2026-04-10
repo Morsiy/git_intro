@@ -1,2 +1,1 @@
 Yusuf Morsi
-25
